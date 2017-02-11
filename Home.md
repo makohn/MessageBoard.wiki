@@ -3,7 +3,7 @@
 1. Unter Datei → Importieren → Maven → _**Existing Maven Projects**_ auswählen
 
 2. In dem Dateisystem-Wizard in das geklonte Projekt navigieren. Den **inneren** MessageBoard Ordner auswählen.
-Es müssten dort 4 Projekte (POM Dateien) zu sehen sein.
+Im Wizard müssten nun 4 Projekte (POM Dateien) zu sehen sein.
 
 3. Diese importieren, darauf achten dass ein Working Set eingetragen ist und das Häckchen gesetzt ist.
 
